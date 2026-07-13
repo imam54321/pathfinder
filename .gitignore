@@ -1,0 +1,9 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# AI Services
+ai-services/venv/
+ai-services/__pycache__/
+ai-services/.env
+*.pyc
